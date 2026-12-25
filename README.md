@@ -36,9 +36,9 @@ C'est normal : l'installateur n'est pas signé avec un certificat payant, alors 
 Clique sur **Se connecter avec Spotify** : la page de connexion de Spotify s'ouvre dans ton navigateur. Accepte, puis reviens dans Vicetify.
 Aucun mot de passe ne passe par l'appli : la connexion se fait chez Spotify, et la session reste sur ton PC, gardée par Windows.
 
-### Spotify refuse la connexion ?
+### Spotify refuse la connexion (erreur 403) ?
 
-L'app Spotify fournie avec Vicetify est limitée par Spotify à quelques comptes. Si la connexion échoue, utilise ta propre app Spotify, c'est gratuit et ça prend deux minutes :
+L'app Spotify fournie avec Vicetify est limitée par Spotify à quelques comptes. Si le tien n'en fait pas partie, **Vicetify ouvre tout seul un guide** pour créer ta propre app Spotify : gratuit, deux minutes, et chaque valeur se copie en un clic. Les étapes, si tu préfères les suivre ici :
 
 1. Va sur le [tableau de bord développeur de Spotify](https://developer.spotify.com/dashboard) et clique sur **Create app**.
 2. Dans **Redirect URIs**, ajoute `http://127.0.0.1:8888/callback`, coche **Web API** et **Web Playback SDK**, puis enregistre.
